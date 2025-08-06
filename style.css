@@ -1,0 +1,354 @@
+body{
+    background-color: black;
+    color: white;
+}
+    
+    
+
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: 'Roboto', sans-serif;
+
+    }
+    .border{
+
+      margin: 2px;
+    }
+    .left{
+        width: 25vw;
+        padding: 10px;
+        
+    }
+    .right{
+        width: 75vw;
+    }
+
+   .home ul li{
+    gap: 3px;
+    display: flex;
+     list-style: none;
+     width: 14px;
+     padding-top: 15px;
+     font-weight: bold;
+   } 
+   .heading{
+    padding: 23px, 10px;
+    align-items: center;
+    gap: 15px;
+    display: flex;
+     width: 30px;
+     padding-top: 10px;
+     font-weight: bold;
+     font-size: 13px;
+   }
+
+   .footer{
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    gap: 13px;
+    font-size: 10px;
+   }
+   .footer a{
+    color: grey;
+   }
+   .library{
+    position: relative;
+    min-height: 80vh;
+   }
+   .header{
+    display: flex;
+  
+    justify-content: space-between;
+    background-color: rgb(36, 34, 34);
+   }
+
+   .header > *{
+    padding: 20px;
+   }
+   .right{
+     margin: 16px 0;
+      
+   }
+   .spotify-playlists{
+    padding: 16px;
+   }
+   .card{
+    width: 200px;
+    background-color: #252525;
+    padding: 10px;
+    border-radius: 5px;
+    position: relative;
+    transition: all 0.9s;
+   
+   }
+
+   .card img{
+    width: 100%;
+    object-fit: contain;
+   }
+   .card > *{
+    padding-top: 10px ;
+   }
+   .cardcontainer{
+    display: flex;
+     gap: 10px;
+     flex-wrap: wrap;
+     margin: 30px;
+     max-height: 60vh;
+     overflow-y: auto;
+    
+     
+   }
+   .play:hover{
+    opacity: 1;
+   }
+   .play{
+    
+    position: absolute;
+    bottom: 130px;
+    right: 20px;
+    opacity:0;
+    transition: all 1s ease-out;
+   }
+   .signupbtn{
+     background-color:rgb(34,34,34);
+     color: rgb(160, 149, 149);
+     font-weight: bold;
+     border: none;
+     outline: none;
+     font-size: 14px;
+     cursor: pointer;
+   }
+   .signupbtn:hover{
+    font-size: 17px;
+    color: white;
+   }
+   .loginbtn{
+     background-color:rgb(255, 255, 255);
+     color: rgb(0, 0, 0);
+     font-weight: bold;
+    border-radius: 20px;
+     cursor: pointer;
+     font-size: 16px;
+     padding: 10px;
+     width: 80px; 
+   }
+   .loginbtn:hover{
+    font-size: 16px;
+    font-weight: bolder;
+    color: rgb(71, 66, 66);
+    font-size: 17px;
+   }
+   .buttons > *{
+    margin: 0 10px;
+   }
+  
+  .right{
+    position: relative;
+  }
+  .playbar{
+    position: absolute;
+    bottom: 20px;
+    min-height: 40px;
+    background-color: #8e8e8e54;
+    padding: 10px;
+    width: 80%;
+    position: fixed;
+    width: 70vw;
+    border-radius: 20px;
+    margin: 7px;
+    
+  }
+  .songbuttons{
+    display: flex;
+    gap:12px;
+    justify-content: center;
+    
+  }
+  .songlist ul{
+    padding: 10px 0px;
+  }
+   .songlist ul li{
+    list-style-type: decimal;
+    display: flex;
+    gap: 20px;
+    padding: 10px 0px;
+    cursor: pointer;
+    border: 1px solid white;
+     margin: 10px 0px;
+    padding: 14px;
+   border-radius: 5px;
+   justify-content: space-between;
+   }
+   .playnow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   .playnow span{
+    width: 100px;
+   }
+
+   .songlist .info{
+    width: 344px;
+   }
+    .songlist{
+      height: 540px;
+      margin: 34px 0px;
+      overflow: auto;
+    } 
+    .seekbar{
+      width: 95%;
+      background-color: rgb(0, 0, 0);
+      height: 4px;
+      position:absolute;
+      border-radius: 2px;
+      bottom: 0;
+      margin: 0 16px;
+      left: 3%;
+      cursor:pointer;
+     
+    }
+    .logo{
+      display: flex;
+    }
+    .kij{
+      font-family: 'Montserrat', sans-serif;
+      padding: 15px;
+      font-weight: bold;
+      width: 30px;
+      font-size: 25px;
+    }
+    .hamburger{
+      display: none;
+    }
+   
+.circle {
+    width: 13px;
+    height: 13px;
+    border-radius: 13px;
+    background-color: black;
+    position: relative;
+    bottom: 5px;
+    left: 0%;
+    transition: left 0.5s;
+}
+    .songbuttons{
+      cursor: pointer;
+    }
+
+    .diljit{
+      display: flex;
+      justify-content: space-between;
+    }
+   
+    .songinfo.songtime{
+      color: black;
+      padding: 5px 20px;
+    }
+    /*responsivenss*/
+    @media (max-width:1230px) {
+      .left{
+        position: absolute;
+        width: -100%;
+        transition: all .3s;
+        z-index: 1;
+        width: 375px;/*for phone, after tapping hamburger*/ 
+        left: -120%;
+      }
+      .songinfo.songtime{
+        width: auto;
+      }
+
+      .spotify-playlists h1{
+      padding: 30px;
+    }
+      .diljit{
+        flex-direction: column;
+        gap: 12px;
+        align-items: center;
+      }
+    .cardcontainer{
+  justify-content: center;
+ 
+}
+.info div{
+  font-size: 13px;
+  word-break: break-all;
+}
+.card{
+  width: 90%;
+  margin: 0;
+}
+
+
+      .left.active{
+        left: 0;
+      }
+      .right{
+        width: 100vw;
+        margin: 0;
+      }
+      .playbar{
+        width: 88vw;
+        height:95px;  
+      }
+    }
+ .seekbar{
+  width: 89%;
+ 
+ }
+    .hamburger{
+      display: block;
+      cursor: pointer;
+    }
+  
+    .hamburgercont{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+    }
+    .cross{
+      position: absolute;
+      right: 20px;
+      padding: 10px;
+      width: 30px;
+      
+    }
+.volll{
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+  gap: 15px;
+}
+.songtime{
+width: 125px;
+padding: 0px 12px;
+color: rgb(255, 255, 255);
+}
+.volume{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  
+}
+.range input{
+  cursor: pointer;
+}
+@media(max-width:400px){
+  .card{
+    width: 74vw;
+  }
+
+}
+.card:hover{
+  background-color:rgb(77, 77, 77)
+}
